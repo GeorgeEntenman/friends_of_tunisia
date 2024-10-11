@@ -3,27 +3,27 @@
             <img src='https://raw.githubusercontent.com/AsBuiltReport/AsBuiltReport/master/AsBuiltReport.png' width="8%" height="8%" /></a>
 </p>
 <p align="center">
-    <a href="https://www.powershellgallery.com/packages/AsBuiltReport.VMware.ESXi/" alt="PowerShell Gallery Version">
-        <img src="https://img.shields.io/powershellgallery/v/AsBuiltReport.VMware.ESXi.svg" /></a>
-    <a href="https://www.powershellgallery.com/packages/AsBuiltReport.VMware.ESXi/" alt="PS Gallery Downloads">
-        <img src="https://img.shields.io/powershellgallery/dt/AsBuiltReport.VMware.ESXi.svg" /></a>
-    <a href="https://www.powershellgallery.com/packages/AsBuiltReport.VMware.ESXi/" alt="PS Platform">
-        <img src="https://img.shields.io/powershellgallery/p/AsBuiltReport.VMware.ESXi.svg" /></a>
+    <a href="https://www.powershellgallery.com/packages/friends_of_tunisia/" alt="PowerShell Gallery Version">
+        <img src="https://img.shields.io/powershellgallery/v/friends_of_tunisia.svg" /></a>
+    <a href="https://www.powershellgallery.com/packages/friends_of_tunisia/" alt="PS Gallery Downloads">
+        <img src="https://img.shields.io/powershellgallery/dt/friends_of_tunisia.svg" /></a>
+    <a href="https://www.powershellgallery.com/packages/friends_of_tunisia/" alt="PS Platform">
+        <img src="https://img.shields.io/powershellgallery/p/friends_of_tunisia.svg" /></a>
 </p>
 <p align="center">
-    <a href="https://github.com/AsBuiltReport/AsBuiltReport.VMware.ESXi/graphs/commit-activity" alt="GitHub Last Commit">
-        <img src="https://img.shields.io/github/last-commit/AsBuiltReport/AsBuiltReport.VMware.ESXi/master.svg" /></a>
-    <a href="https://raw.githubusercontent.com/AsBuiltReport/AsBuiltReport.VMware.ESXi/master/LICENSE" alt="GitHub License">
-        <img src="https://img.shields.io/github/license/AsBuiltReport/AsBuiltReport.VMware.ESXi.svg" /></a>
-    <a href="https://github.com/AsBuiltReport/AsBuiltReport.VMware.ESXi/graphs/contributors" alt="GitHub Contributors">
-        <img src="https://img.shields.io/github/contributors/AsBuiltReport/AsBuiltReport.VMware.ESXi.svg"/></a>
+    <a href="https://github.com/AsBuiltReport/friends_of_tunisia/graphs/commit-activity" alt="GitHub Last Commit">
+        <img src="https://img.shields.io/github/last-commit/AsBuiltReport/friends_of_tunisia/master.svg" /></a>
+    <a href="https://raw.githubusercontent.com/AsBuiltReport/friends_of_tunisia/master/LICENSE" alt="GitHub License">
+        <img src="https://img.shields.io/github/license/AsBuiltReport/friends_of_tunisia.svg" /></a>
+    <a href="https://github.com/AsBuiltReport/friends_of_tunisia/graphs/contributors" alt="GitHub Contributors">
+        <img src="https://img.shields.io/github/contributors/AsBuiltReport/friends_of_tunisia.svg"/></a>
 </p>
 <p align="center">
     <a href="https://twitter.com/AsBuiltReport" alt="Twitter">
             <img src="https://img.shields.io/twitter/follow/AsBuiltReport.svg?style=social"/></a>
 </p>
 
-# VMware ESXi As Built Report
+# friends_of_tunisia
 
 VMware ESXi As Built Report is a PowerShell module which works in conjunction with [AsBuiltReport.Core](https://github.com/AsBuiltReport/AsBuiltReport.Core).
 
@@ -62,7 +62,7 @@ This report is compatible with the following PowerShell versions;
 PowerShell 5.1 or PowerShell 7, and the following PowerShell modules are required for generating a VMware ESXi As Built report.
 
 - [VMware PowerCLI Module](https://www.powershellgallery.com/packages/VMware.PowerCLI/)
-- [AsBuiltReport.VMware.ESXi Module](https://www.powershellgallery.com/packages/AsBuiltReport.VMware.ESXi/)
+- [friends_of_tunisia Module](https://www.powershellgallery.com/packages/friends_of_tunisia/)
 
 ### Linux & macOS
 * .NET Core is required for cover page image support on Linux and macOS operating systems.
@@ -82,7 +82,7 @@ Open a PowerShell terminal window and install each of the required modules.
 
 ```powershell
 install-module VMware.PowerCLI -MinimumVersion 12.3 -AllowClobber
-install-module AsBuiltReport.VMware.ESXi
+install-module friends_of_tunisia
 ```
 
 ## :pencil2:Configuration
@@ -193,7 +193,7 @@ The **VM** schema is used to configure health checks for virtual machines.
 PS C:\> New-AsBuiltReport -Report VMware.ESXi -Target 'esxi-01.corp.local' -Username 'root' -Password 'VMware1!' -Format Html,Word -OutputFolderPath 'C:\Users\Tim\Documents' -Timestamp
 
 # Generate an ESXi As Built Report for ESXi server 'esxi-01.corp.local' using specified credentials and report configuration file. Export report to Text, HTML & DOCX formats. Use default report style. Save reports to 'C:\Users\Tim\Documents'. Display verbose messages to the console.
-PS C:\> New-AsBuiltReport -Report VMware.ESXi -Target 'esxi-01.corp.local' -Username 'root' -Password 'VMware1!' -Format Text,Html,Word -OutputFolderPath 'C:\Users\Tim\Documents' -ReportConfigFilePath 'C:\Users\Tim\AsBuiltReport\AsBuiltReport.VMware.ESXi.json' -Verbose
+PS C:\> New-AsBuiltReport -Report VMware.ESXi -Target 'esxi-01.corp.local' -Username 'root' -Password 'VMware1!' -Format Text,Html,Word -OutputFolderPath 'C:\Users\Tim\Documents' -ReportConfigFilePath 'C:\Users\Tim\AsBuiltReport\friends_of_tunisia.json' -Verbose
 
 # Generate an ESXi As Built Report for ESXi server 'esxi-01.corp.local' using stored credentials. Export report to HTML & Text formats. Use default report style. Highlight environment issues within the report. Save reports to 'C:\Users\Tim\Documents'.
 PS C:\> $Creds = Get-Credential
